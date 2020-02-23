@@ -51,7 +51,7 @@
     - used for fetching
 - index on created_by
 
-#### `polymorphic assocation`
+#### `polymorphic association`
 Both a user and a business can be associated to an invoice. A user can create an invoice on behalf of the business they are associated with. If a user is not associated with a business then the invoice will be associated to the user.
 
 invoice_type: `individual` or `biz`
