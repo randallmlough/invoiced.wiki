@@ -21,6 +21,7 @@ Invoiced is an invoicing application for both individuals and businesses inspire
 4. Users Dashboard (3/11/2019, 2 days)
     - Logged in users have a private dashboard to do quick actions such as create an invoice
     - Logged in users can view which invoices have been paid, passed due, and are upcoming
+    - Logged in users can pay or change status of an invoice
 
 5. Invoice Search (3/12/2019, 1 day)
     - Logged in users can search for an invoice by invoice #
