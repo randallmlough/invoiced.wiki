@@ -39,7 +39,7 @@
         avatar: ""
       }
     },
-    businesses: {
+    organization: {
       1: {
         id: 1,
         name: "Bluths Original Frozen Banana Stand",
@@ -47,12 +47,42 @@
       }
     }
   },
-  ui: {
-    loading: true / false
+  session: {
+    sessionToken: "eyJzdWIiOiIxIiwibmFtZSI6IkpvaG4gRG9lIiwib3JnYW5pemF0aW9uSWQiOjEsInJiYWMiOnsiaXNfYWRtaW4iOnRydWUsImludm9pY2VzIjp7ImNyZWF0ZSI6dHJ1ZSwiZWRpdCI6dHJ1ZSwidXBkYXRlIjp0cnVlLCJkZWxldGUiOnRydWV9fSwiaWF0IjoxNTE2MjM5MDIyfQ",
+    currentUser: {
+      sub: "1",
+      name: "John Doe",
+      organizationId: 1,
+      rbac: {
+        is_admin: true,
+        invoices: {
+          create: true,
+          edit: true,
+          update: true,
+          delete: true
+        }
+      },
+      iat: 1516239022
+    }
+  }
+}
+```
+
+session_token is a base64 json object containing details about the user and their permissions. Session token is stored in a cookie and retrieved and decoded upon initialization. The decoded object is then stored as the `currentUser` object. 
+
+```json
+{
+  "sub": "1",
+  "name": "John Doe",
+  "rbac": {
+     "is_admin": true,
+     "invoices": {
+        "create": true,
+        "edit": true,
+        "update": true,
+        "delete": true
+     }
   },
-  errors: {
-    login: ["Incorrect email or password given"]
-  },
-  session: { currentUserId: 1 }
+  "iat": 1516239022
 }
 ```
