@@ -70,19 +70,22 @@
 
 session_token is a base64 json object containing details about the user and their permissions. Session token is stored in a cookie and retrieved and decoded upon initialization. The decoded object is then stored as the `currentUser` object. 
 
-```json
+```js
+// currentUser object
+// no sensitive information should be included since it will be readable (but tamperproof) by browsers and javascript
 {
-  "sub": "1",
-  "name": "John Doe",
-  "rbac": {
-     "is_admin": true,
-     "invoices": {
-        "create": true,
-        "edit": true,
-        "update": true,
-        "delete": true
-     }
+  sub: "1", // references user id
+  name: "John Doe", // store only non sensitive presentational information
+  organizationId: 1, // references the organization if they are associated with one (may include org name to display across the app)
+  rbac: { // what the user can and can not do in the app. 
+    is_admin: true,
+    invoices: {
+      create: true,
+      edit: true,
+      update: true,
+      delete: true
+    }
   },
-  "iat": 1516239022
+  iat: 1516239022
 }
 ```
