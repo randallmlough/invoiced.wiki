@@ -458,7 +458,7 @@ does not require a user in session store to access
 </details>
 
 ### Authenticated Routes
-requires user in session store to access
+requires user in session store to access. The frontend application uses the returned http status codes to determine what to do next. For example, if a status code of `401 unauthorized` is returned due to the server unable to verify the authenticity of the user, then the frontend application will remove session information if it exists and prompt the user to re-log back in. If a `403 forbidden` status is returned, the server was able to verify the user, however, the user has insufficient permissions to complete the requested task.
 <details>
     <summary>/</summary>
     The user's dashboard. Shows the user a snap shot of their account like invoices paid and past due along with some quick actions. 
