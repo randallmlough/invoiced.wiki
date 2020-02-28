@@ -47,6 +47,7 @@
 | due_date        | datetime  |                         |
 | invoice_number  | integer   |                         |
 | total_due       | float     |                         |
+| private         | bool      | default 'false'         |
 | recipient       | jsonb     | default '{}'            |
 
 * index on uuid, unique: true
