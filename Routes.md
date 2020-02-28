@@ -71,6 +71,7 @@ Example: a `post` request to `/api/v1/auth/register` will register a new user
                     <ul>
                         <li>200 ok</li>
                         <li>400 bad request</li>
+                        <li>401 unauthorized</li>
                         <li>500 internal server error</li>
                     </ul>
                 </li>
@@ -86,6 +87,7 @@ Example: a `post` request to `/api/v1/auth/register` will register a new user
                     <ul>
                         <li>200 ok</li>
                         <li>400 bad request</li>
+                        <li>401 unauthorized</li>
                         <li>404 not found</li>
                         <li>500 internal server error</li>
                     </ul>
@@ -102,6 +104,7 @@ Example: a `post` request to `/api/v1/auth/register` will register a new user
                     <ul>
                         <li>200 ok</li>
                         <li>400 bad request</li>
+                        <li>401 unauthorized</li>
                         <li>404 not found</li>
                         <li>500 internal server error</li>
                     </ul>
@@ -118,6 +121,7 @@ Example: a `post` request to `/api/v1/auth/register` will register a new user
                     <ul>
                         <li>204 no content</li>
                         <li>400 bad request</li>
+                        <li>401 unauthorized</li>
                         <li>404 not found</li>
                         <li>500 internal server error</li>
                     </ul>
@@ -140,6 +144,7 @@ Example: a `post` request to `/api/v1/auth/register` will register a new user
                     <ul>
                         <li>200 ok</li>
                         <li>400 bad request</li>
+                        <li>401 unauthorized</li>
                         <li>500 internal server error</li>
                     </ul>
                 </li>
@@ -162,6 +167,7 @@ Example: a `post` request to `/api/v1/auth/register` will register a new user
                     <ul>
                         <li>201 created</li>
                         <li>400 bad request</li>
+                        <li>401 unauthorized</li>
                         <li>500 internal server error</li>
                     </ul>
                 </li>
@@ -181,6 +187,7 @@ Example: a `post` request to `/api/v1/auth/register` will register a new user
                         <ul>
                             <li>200 ok</li>
                             <li>400 bad request</li>
+                            <li>401 unauthorized</li>
                             <li>404 not found</li>
                             <li>500 internal server error</li>
                         </ul>
@@ -196,8 +203,9 @@ Example: a `post` request to `/api/v1/auth/register` will register a new user
                     <li>Response status codes:
                         <ul>
                             <li>200 ok</li>
-                            <li>401 unauthorized</li>
                             <li>400 bad request</li>
+                            <li>401 unauthorized</li>
+                            <li>403 forbidden</li>
                             <li>404 not found</li>
                             <li>500 internal server error</li>
                         </ul>
@@ -213,8 +221,9 @@ Example: a `post` request to `/api/v1/auth/register` will register a new user
                     <li>Response status codes:
                         <ul>
                             <li>204 no content</li>
-                            <li>401 unauthorized</li>
                             <li>400 bad request</li>
+                            <li>401 unauthorized</li>
+                            <li>403 forbidden</li>
                             <li>404 not found</li>
                             <li>500 internal server error</li>
                         </ul>
@@ -235,6 +244,7 @@ Example: a `post` request to `/api/v1/auth/register` will register a new user
                                     <ul>
                                         <li>200 ok</li>
                                         <li>400 bad request</li>
+                                        <li>401 unauthorized</li>
                                         <li>500 internal server error</li>
                                     </ul>
                                 </li>
@@ -256,6 +266,7 @@ Example: a `post` request to `/api/v1/auth/register` will register a new user
                                         <li>201 created</li>
                                         <li>400 bad request</li>
                                         <li>401 unauthorized</li>
+                                        <li>403 forbidden</li>
                                         <li>500 internal server error</li>
                                     </ul>
                                 </li>
@@ -277,6 +288,7 @@ Example: a `post` request to `/api/v1/auth/register` will register a new user
                                         <li>200 ok</li>
                                         <li>400 bad request</li>
                                         <li>401 unauthorized</li>
+                                        <li>403 forbidden</li>
                                         <li>404 not found</li>
                                         <li>500 internal server error</li>
                                     </ul>
@@ -299,6 +311,7 @@ Example: a `post` request to `/api/v1/auth/register` will register a new user
                                         <li>204 no content</li>
                                         <li>400 bad request</li>
                                         <li>401 unauthorized</li>
+                                        <li>403 forbidden</li>
                                         <li>404 not found</li>
                                         <li>500 internal server error</li>
                                     </ul>
@@ -325,6 +338,7 @@ Example: a `post` request to `/api/v1/auth/register` will register a new user
                     <ul>
                         <li>200 ok</li>
                         <li>400 bad request</li>
+                        <li>401 unauthorized</li>
                         <li>500 internal server error</li>
                     </ul>
                 </li>
@@ -345,6 +359,7 @@ Example: a `post` request to `/api/v1/auth/register` will register a new user
                     <ul>
                         <li>201 created</li>
                         <li>400 bad request</li>
+                        <li>401 unauthorized</li>
                         <li>500 internal server error</li>
                     </ul>
                 </li>
@@ -360,6 +375,8 @@ Example: a `post` request to `/api/v1/auth/register` will register a new user
                     <ul>
                         <li>200 ok</li>
                         <li>400 bad request</li>
+                        <li>401 unauthorized</li>
+                        <li>403 forbidden</li>
                         <li>404 not found</li>
                         <li>500 internal server error</li>
                     </ul>
@@ -376,6 +393,8 @@ Example: a `post` request to `/api/v1/auth/register` will register a new user
                     <ul>
                         <li>200 ok</li>
                         <li>400 bad request</li>
+                        <li>401 unauthorized</li>
+                        <li>403 forbidden</li>
                         <li>404 not found</li>
                         <li>500 internal server error</li>
                     </ul>
@@ -393,6 +412,7 @@ Example: a `post` request to `/api/v1/auth/register` will register a new user
                         <li>200 ok</li>
                         <li>400 bad request</li>
                         <li>401 unauthorized</li>
+                        <li>403 forbidden</li>
                         <li>404 not found</li>
                         <li>500 internal server error</li>
                     </ul>
@@ -410,6 +430,7 @@ Example: a `post` request to `/api/v1/auth/register` will register a new user
                         <li>204 no content</li>
                         <li>400 bad request</li>
                         <li>401 unauthorized</li>
+                        <li>403 forbidden</li>
                         <li>404 not found</li>
                         <li>500 internal server error</li>
                     </ul>
